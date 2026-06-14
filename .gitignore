@@ -1,0 +1,6 @@
+# Generated calendar PDFs
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
